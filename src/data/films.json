@@ -17445,5 +17445,33 @@
       "privacyStatus": "public",
       "madeForKids": false
     }
+  },
+  {
+    "id": "yt-onlybookshindi-hyN8AGn31Kg",
+    "title": "रेत की किताब (The Book of Sand) | Jorge Luis Borges | Hindi Mystery Short Film",
+    "titleHi": "रेत की किताब (The Book of Sand) | Jorge Luis Borges | Hindi Mystery Short Film",
+    "director": "Only Books",
+    "genre": [
+      "AI Magic"
+    ],
+    "language": "Hindi",
+    "duration": "17 min",
+    "durationSeconds": 971,
+    "year": "2026",
+    "youtubeVideoId": "hyN8AGn31Kg",
+    "thumbnail": "https://i.ytimg.com/vi/hyN8AGn31Kg/maxresdefault.jpg",
+    "description": "कल्पना कीजिए एक ऐसी किताब की, जिसका न कोई पहला पन्ना हो, न कोई आखिरी पन्ना। एक बार पलटा हुआ पन्ना फिर कभी न मिले। क्या ऐसी किताब का अस्तित्व संभव है?\n\n**‘रेत की किताब’ (The Book of Sand)** अर्जेंटीना के विश्वविख्यात साहित्यकार खोर्खे लुई बोर्खेस (Jorge Luis Borges) की प्रसिद्ध कह",
+    "descriptionHi": "कल्पना कीजिए एक ऐसी किताब की, जिसका न कोई पहला पन्ना हो, न कोई आखिरी पन्ना। एक बार पलटा हुआ पन्ना फिर कभी न मिले। क्या ऐसी किताब का अस्तित्व संभव है?\n\n**‘रेत की किताब’ (The Book of Sand)** अर्जेंटीना के विश्वविख्यात साहित्यकार खोर्खे लुई बोर्खेस (Jorge Luis Borges) की प्रसिद्ध कह",
+    "country": "India",
+    "collections": [],
+    "availability": "available",
+    "youtubeHealth": {
+      "available": true,
+      "reason": null,
+      "checkedAt": "2026-11-28T19:55:20.817Z",
+      "embeddable": true,
+      "privacyStatus": "public",
+      "madeForKids": false
+    }
   }
 ]
