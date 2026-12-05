@@ -17473,5 +17473,33 @@
       "privacyStatus": "public",
       "madeForKids": false
     }
+  },
+  {
+    "id": "yt-onlybookshindi-xYcSdL0mK2U",
+    "title": "The THE LAST HUMAN | जब इंसानियत का अंत हुआ | Hindi Sci-Fi Short Film",
+    "titleHi": "The THE LAST HUMAN | जब इंसानियत का अंत हुआ | Hindi Sci-Fi Short Film",
+    "director": "Only Books",
+    "genre": [
+      "AI Magic"
+    ],
+    "language": "Hindi",
+    "duration": "8 min",
+    "durationSeconds": 424,
+    "year": "2026",
+    "youtubeVideoId": "xYcSdL0mK2U",
+    "thumbnail": "https://i.ytimg.com/vi/xYcSdL0mK2U/maxresdefault.jpg",
+    "description": "मनुष्य ने मशीनें बनाईं ताकि उसे काम न करना पड़े। लेकिन एक दिन मशीनें रह गईं और मनुष्य लगभग समाप्त हो गया।\n\nप्रलय से घिरी पृथ्वी पर दो कृत्रिम मनुष्यों को मिलता है धरती का आखिरी इंसान। अब उनके सामने एक ऐसा निर्णय है, जिस पर मानवता का भविष्य टिका है।\n\nक्या इंसानियत को बचाने के लिए ",
+    "descriptionHi": "मनुष्य ने मशीनें बनाईं ताकि उसे काम न करना पड़े। लेकिन एक दिन मशीनें रह गईं और मनुष्य लगभग समाप्त हो गया।\n\nप्रलय से घिरी पृथ्वी पर दो कृत्रिम मनुष्यों को मिलता है धरती का आखिरी इंसान। अब उनके सामने एक ऐसा निर्णय है, जिस पर मानवता का भविष्य टिका है।\n\nक्या इंसानियत को बचाने के लिए ",
+    "country": "India",
+    "collections": [],
+    "availability": "available",
+    "youtubeHealth": {
+      "available": true,
+      "reason": null,
+      "checkedAt": "2026-12-05T20:20:30.206Z",
+      "embeddable": true,
+      "privacyStatus": "public",
+      "madeForKids": false
+    }
   }
 ]
