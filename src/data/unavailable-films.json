@@ -1901,5 +1901,36 @@
     },
     "isPublished": false,
     "removedAt": "2026-10-08T09:29:46.938Z"
+  },
+  {
+    "id": "yt-P7nUNPLnGQ8",
+    "title": "WUSS: Big Boys Don’t Cry",
+    "titleHi": "WUSS: Big Boys Don’t Cry",
+    "director": "Short Frame: Award Winning Short Films",
+    "genre": [
+      "Award Winning",
+      "Documentary",
+      "Horror"
+    ],
+    "language": "English",
+    "duration": "14 min",
+    "durationSeconds": 811,
+    "year": "2026",
+    "youtubeVideoId": "P7nUNPLnGQ8",
+    "thumbnail": "https://i.ytimg.com/vi/P7nUNPLnGQ8/maxresdefault.jpg",
+    "description": "WUSS is an award-winning drama short film about childhood loss, vulnerability, and the pressure to “be strong. ” When a young boy is abandoned by his father and his beloved cat goes missing, he sets out on a quiet, emotional search that forces him to confront grief, self-blame, and the feelings he’s been taught to hide.",
+    "descriptionHi": "WUSS is an award-winning drama short film about childhood loss, vulnerability, and the pressure to “be strong. ” When a young boy is abandoned by his father and his beloved cat goes missing, he sets out on a quiet, emotional search that forces him to confront grief, self-blame, and the feelings he’s been taught to hide.",
+    "country": "International",
+    "availability": "removed_or_private",
+    "youtubeHealth": {
+      "available": false,
+      "reason": "removed_or_private",
+      "checkedAt": "2026-12-10T17:19:10.397Z",
+      "embeddable": false,
+      "privacyStatus": "unavailable",
+      "madeForKids": null
+    },
+    "isPublished": false,
+    "removedAt": "2026-12-10T17:19:10.397Z"
   }
 ]

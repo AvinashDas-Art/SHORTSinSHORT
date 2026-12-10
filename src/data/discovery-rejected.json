@@ -22335,5 +22335,26 @@
     "title": "Eggshells (2026 UIL 6A Digital Animation State Champion, Dallas Int. Film Festival: HS Showcase)",
     "rejectedAt": "2026-12-09T15:31:56.013Z",
     "rejectionType": "automatic"
+  },
+  {
+    "youtubeVideoId": "5gZQoZxHBzQ",
+    "reason": "runtime_under_1_minute",
+    "title": "Film Sécurité routière lycée Sainte Claire Deville d'Issoire",
+    "rejectedAt": "2026-12-10T17:19:14.051Z",
+    "rejectionType": "automatic"
+  },
+  {
+    "youtubeVideoId": "NFudVMlA6fQ",
+    "reason": "runtime_under_1_minute",
+    "title": "L'ANIMATION FRANÇAISE AU FESTIVAL DU COURT #cinema #festival #courtsmétrages #clermontferrand",
+    "rejectedAt": "2026-12-10T17:19:14.051Z",
+    "rejectionType": "automatic"
+  },
+  {
+    "youtubeVideoId": "1ZIkAVhdXRg",
+    "reason": "runtime_over_30_minutes",
+    "title": "POLA | Marathi Short Film (with subtitle) 2026",
+    "rejectedAt": "2026-12-10T17:19:14.051Z",
+    "rejectionType": "automatic"
   }
 ]
