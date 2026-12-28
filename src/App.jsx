@@ -25,7 +25,8 @@ const ProfileModal = lazy(() => import('./components/ProfileModal'));
 import filmsData from './data/films.json';
 import { getDailyHeroFilms, getIndiaDateKey } from './utils/dailyHeroFilms';
 import { filmPath } from './utils/slug';
-import { cleanFilmTitle, cleanEditorialText } from './utils/editorialText';
+import { cleanFilmTitle } from './utils/editorialText';
+import { filmSeo } from './utils/filmSeo';
 
 const SITE_URL = 'https://www.shortsinshort.com';
 const DEFAULT_TITLE = 'Watch Hindi & World Short Films Online | SHORTSinSHORT';
@@ -244,40 +245,22 @@ export default function App() {
   // details instead of the generic homepage ones.
   useEffect(() => {
     if (activeFilm) {
-      const title = cleanFilmTitle(activeFilm.title, lang) || DEFAULT_TITLE;
-      const description = cleanEditorialText(activeFilm.descriptionHi || activeFilm.description, lang) || DEFAULT_DESCRIPTION;
       // Folding the film's language into its own title/description - e.g.
       // "Aplam Chaplam - Hindi Short Film | SHORTSinSHORT" - is what actually
       // lets a specific film surface for long-tail searches like "hindi
       // short film [name]" or "[language] short films online", rather than
       // competing on bare, YouTube/Netflix-dominated terms like "short film".
-      const filmLanguage = typeof activeFilm.language === 'string' ? activeFilm.language.trim() : '';
-      const pageTitle = filmLanguage
-        ? `${title} - ${filmLanguage} Short Film | SHORTSinSHORT`
-        : `${title} - Short Film | SHORTSinSHORT`;
-      const seoDescription = filmLanguage
-        ? `Watch "${title}", a ${filmLanguage} short film, on SHORTSinSHORT. ${description}`
-        : description;
-      document.title = pageTitle;
-      setMetaTag('name', 'description', seoDescription);
-      setMetaTag('property', 'og:title', pageTitle);
-      setMetaTag('property', 'og:description', seoDescription);
-      if (activeFilm.thumbnail) setMetaTag('property', 'og:image', activeFilm.thumbnail);
-      setMetaTag('name', 'twitter:title', pageTitle);
-      setMetaTag('name', 'twitter:description', seoDescription);
-      const canonicalUrl = SITE_URL + filmPath(activeFilm);
-      setCanonical(canonicalUrl);
-      setJsonLd({
-        '@context': 'https://schema.org',
-        '@type': 'VideoObject',
-        name: title,
-        description,
-        thumbnailUrl: activeFilm.thumbnail ? [activeFilm.thumbnail] : undefined,
-        uploadDate: activeFilm.year ? `${activeFilm.year}-01-01` : undefined,
-        duration: Number.isFinite(activeFilm.durationSeconds) ? `PT${activeFilm.durationSeconds}S` : undefined,
-        embedUrl: activeFilm.youtubeVideoId ? `https://www.youtube.com/embed/${activeFilm.youtubeVideoId}` : undefined,
-        contentUrl: activeFilm.youtubeVideoId ? `https://www.youtube.com/watch?v=${activeFilm.youtubeVideoId}` : undefined
-      });
+      // The wording lives in utils/filmSeo.js, shared with the build step.
+      const seo = filmSeo(activeFilm, lang);
+      document.title = seo.pageTitle;
+      setMetaTag('name', 'description', seo.description);
+      setMetaTag('property', 'og:title', seo.pageTitle);
+      setMetaTag('property', 'og:description', seo.description);
+      if (seo.image) setMetaTag('property', 'og:image', seo.image);
+      setMetaTag('name', 'twitter:title', seo.pageTitle);
+      setMetaTag('name', 'twitter:description', seo.description);
+      setCanonical(seo.url);
+      setJsonLd(seo.jsonLd);
     } else {
       const page = PAGE_META[location.pathname];
       const pageTitle = page ? `${page.title} | SHORTSinSHORT` : DEFAULT_TITLE;
