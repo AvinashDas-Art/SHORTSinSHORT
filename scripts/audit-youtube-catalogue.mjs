@@ -111,6 +111,8 @@ for (const film of films) {
       ...film,
       youtubeVideoId: film.youtubeVideoId || videoId,
       durationSeconds: seconds,
+      // Google के VideoObject के लिए YouTube की असली upload तारीख़।
+      publishedAt: item.snippet?.publishedAt || film.publishedAt,
       availability: 'available',
       youtubeHealth: health,
     });
