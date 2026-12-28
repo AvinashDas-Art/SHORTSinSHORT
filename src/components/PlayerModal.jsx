@@ -243,14 +243,16 @@ export default function PlayerModal({ film, onClose, lang, setLang }) {
 
       <div className="sis3-player-stage">
         <div className="sis3-video-frame">
-          {!showFilm ? (
-            <div className="sis3-player-wait" aria-hidden="true" />
-          ) : videoId ? (
+          {videoId ? (
             <>
+              {/* The player is on the page from the start, paused behind the
+                  Cinema Club note, so Google sees a film here and not just
+                  the note. It starts playing once the note is dismissed. */}
               <iframe
+                key={showFilm ? 'play' : 'waiting'}
                 ref={iframeRef}
                 id="sis-tv-youtube"
-                src={`https://www.youtube-nocookie.com/embed/${videoId}?autoplay=1&rel=0&playsinline=1&controls=0&enablejsapi=1&iv_load_policy=3&cc_load_policy=0&vq=hd1080`}
+                src={`https://www.youtube-nocookie.com/embed/${videoId}?autoplay=${showFilm ? 1 : 0}&rel=0&playsinline=1&controls=0&enablejsapi=1&iv_load_policy=3&cc_load_policy=0&vq=hd1080`}
                 title={title}
                 onLoad={() => {
                   window.setTimeout(requestBestQuality, 600);
@@ -260,14 +262,14 @@ export default function PlayerModal({ film, onClose, lang, setLang }) {
                 allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
                 allowFullScreen
               />
-              <nav className={`sis-tv-player-controls${controlsVisible ? '' : ' is-hidden'}`} aria-label="Film controls" aria-hidden={!controlsVisible}>
+              {showFilm && <nav className={`sis-tv-player-controls${controlsVisible ? '' : ' is-hidden'}`} aria-label="Film controls" aria-hidden={!controlsVisible}>
                 <button type="button" tabIndex={controlsVisible ? 0 : -1} onFocus={showControls} onClick={() => { seekBy(-10); showControls(); }} aria-label="Rewind 10 seconds">↶ <span>10</span></button>
                 <button type="button" tabIndex={controlsVisible ? 0 : -1} onFocus={showControls} onClick={togglePlayback} aria-label={isPlaying ? 'Pause film' : 'Play film'} className="sis-tv-play">
                   {isPlaying ? 'Ⅱ' : '▶'}
                 </button>
                 <button type="button" tabIndex={controlsVisible ? 0 : -1} onFocus={showControls} onClick={() => { seekBy(10); showControls(); }} aria-label="Forward 10 seconds"><span>10</span> ↷</button>
                 <button type="button" tabIndex={controlsVisible ? 0 : -1} onFocus={showControls} onClick={() => { toggleFullscreen(); showControls(); }} aria-label={isFullscreen ? 'Exit fullscreen' : 'Fullscreen'}>{isFullscreen ? '×' : '⛶'}</button>
-              </nav>
+              </nav>}
             </>
           ) : <p>{lang === 'hi' ? 'वीडियो उपलब्ध नहीं है' : 'Video unavailable'}</p>}
         </div>
