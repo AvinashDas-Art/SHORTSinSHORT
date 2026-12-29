@@ -613,6 +613,7 @@ export default function App() {
           <button type="button" onClick={() => { navigate('/cancellation-refund'); window.scrollTo(0, 0); }} className="border-0 bg-transparent hover:text-white">{lang === 'hi' ? 'Cancellation और Refund' : 'Cancellation & Refund'}</button>
           <button type="button" onClick={() => { navigate('/privacy'); window.scrollTo(0, 0); }} className="border-0 bg-transparent hover:text-white">Privacy</button>
         </nav>
+        <p className="mt-4"><a href="https://choohabilli.com/" target="_blank" rel="noopener" className="hover:text-white">{lang === 'hi' ? 'खेलने का मन है? चूहाबिल्ली पर आइए' : 'Fancy a game? Play on ChoohaBilli'}</a></p>
       </footer>
     </div>
   );
