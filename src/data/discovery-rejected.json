@@ -27445,5 +27445,33 @@
     "title": "Tunnelrat | \"He's a bit jumpy.\"",
     "rejectedAt": "2026-12-31T09:52:57.588Z",
     "rejectionType": "automatic"
+  },
+  {
+    "youtubeVideoId": "Q6WMuQe6bpQ",
+    "reason": "non_film_title",
+    "title": "Every Oscar Nominated Animated Short Film Ever Ranked: Number 364  #animation #oscars #film #shorts",
+    "rejectedAt": "2027-01-01T10:16:46.804Z",
+    "rejectionType": "automatic"
+  },
+  {
+    "youtubeVideoId": "CEb83a5vnds",
+    "reason": "runtime_under_1_minute",
+    "title": "India's First Bafta Winning Film 👍👍😳 #shorts #latestnews #indianews #viralvideo #viral",
+    "rejectedAt": "2027-01-01T10:16:46.804Z",
+    "rejectionType": "automatic"
+  },
+  {
+    "youtubeVideoId": "pmhspsLCDhg",
+    "reason": "runtime_under_1_minute",
+    "title": "BAFTA Award for Best Animated Film (2007-2024) #shorts",
+    "rejectedAt": "2027-01-01T10:16:46.804Z",
+    "rejectionType": "automatic"
+  },
+  {
+    "youtubeVideoId": "VNJzS-zSZNQ",
+    "reason": "runtime_over_30_minutes",
+    "title": "সে ভুল করেছে. FULL MOVIE | Bengali Short Film | Bengali Short Movie",
+    "rejectedAt": "2027-01-01T10:16:46.804Z",
+    "rejectionType": "automatic"
   }
 ]
